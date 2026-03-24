@@ -63,8 +63,6 @@ stratgen-agent/
 ├── documentacion_test_stratgen.md # Full technical docs for the test script
 │
 ├── requirements.txt               # App dependencies (HF Spaces)
-├── dom_diagnostics.log            # DOM snapshot used to identify CSS selectors
-├── test_stratgen.log              # Generated on test run — full session log
 │
 └── .gitignore
 ```
