@@ -58,8 +58,6 @@ Includes a **Selenium-based automated test** that drives the entire conversation
 stratgen-agent/
 │
 ├── StratGen_Agent_v4.ipynb        # Full agent — development notebook
-├── app.py                         # Auto-generated from notebook via nbconvert
-│                                  # (deployed to Hugging Face Spaces)
 │
 ├── 05_webdriver.py                # Selenium end-to-end test against live HF app
 ├── documentacion_test_stratgen.md # Full technical docs for the test script
